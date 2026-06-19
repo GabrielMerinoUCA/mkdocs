@@ -1,0 +1,13 @@
+site_name: My Docs
+nav:
+  - Inicio: index.md
+  - Subsistemas:
+    - Arquitectura Global: ./subsistemas/Aegis_Global_Intercept_Architecture.md
+    - Matriz de Amenazas: ./subsistemas/Project_SIMBI_Threat_Matrix.md
+    - Seguro de Fallas: ./subsistemas/Protocol_Zero_FailSafe_Manual.md
+theme:
+  name: material
+
+markdown_extensions:
+  - pymdownx.superfences
+  - pymdownx.tabbed
